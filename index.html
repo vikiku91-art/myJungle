@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viki Jungle</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jura:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- ===== כותרת ===== -->
+    <header>
+        <h1>Welcome to Viki's Jungle</h1>
+        <p class="note">(even though almost none of these animals would actually survive in a jungle...)</p>
+        <p class="subtitle">Click an animal or press its key to hear it!</p>
+        <button id="music-btn">Play Music</button>
+    </header>
+
+    <!-- ===== חיות===== -->
+    <main>
+        <section class="jungle">
+
+            <div class="animal" id="dog">
+                <img src="images/dog.jpeg" alt="Dog">
+                <h3>Dog</h3>
+                <span class="key">D</span>
+            </div>
+
+            <div class="animal" id="cat">
+                <img src="images/cat.jpeg" alt="Cat">
+                <h3>Cat</h3>
+                <span class="key">C</span>
+            </div>
+
+            <div class="animal" id="cow">
+                <img src="images/cow.jpeg" alt="Cow">
+                <h3>Cow</h3>
+                <span class="key">M</span>
+            </div>
+
+            <div class="animal" id="elephant">
+                <img src="images/elephant.jpeg" alt="Elephant">
+                <h3>Elephant</h3>
+                <span class="key">E</span>
+            </div>
+
+            <div class="animal" id="goat">
+                <img src="images/goat.jpeg" alt="Goat">
+                <h3>Goat</h3>
+                <span class="key">G</span>
+            </div>
+
+            <div class="animal" id="parrot">
+                <img src="images/parrot.jpeg" alt="Parrot">
+                <h3>Parrot</h3>
+                <span class="key">P</span>
+            </div>
+
+            <div class="animal" id="horse">
+                <img src="images/horse.jpeg" alt="Horse">
+                <h3>Horse</h3>
+                <span class="key">H</span>
+            </div>
+
+        </section>
+
+        <!-- כאן ה-JS יכתוב איזו חיה נלחצה -->
+        <p id="message">Who will you wake up first?</p>
+    </main>
+
+    <!-- ===== תחתית ===== -->
+    <footer>
+        <p>Made by Viki Kuzmin · Exercise 3</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,178 @@
+
+
+/* ===== צבעי האתר===== */
+:root {
+    --dark-green: #164b35;
+    --green: #263a31;
+    --light-green: #a9c9b7;
+    --yellow: #e29f0d;
+    --white: #e9dd8e;
+}
+
+/* ===== הגדרות כלליות ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Jura', Arial, sans-serif;
+    background: linear-gradient(to bottom, var(--dark-green), var(--green));
+    color: var(--white);
+    min-height: 100vh;
+    text-align: center;
+}
+
+/* ===== כותרת ===== */
+header {
+    padding: 40px 20px 20px;
+}
+
+h1 {
+    font-size: 3rem;
+    color: var(--yellow);
+    /* אנימציה שרצה כל הזמן - מוגדרת למטה ב-keyframes */
+    animation: swing 3s ease-in-out infinite;
+}
+
+.note {
+    font-size: 0.9rem;
+    font-style: italic;
+    color: var(--light-green);
+    margin-top: 8px;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    margin: 15px 0;
+}
+
+/* ===== כפתור הפעלת מוזיקה ===== */
+#music-btn {
+    font-family: inherit;
+    font-size: 1rem;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 30px;
+    background-color: var(--yellow);
+    color: var(--dark-green);
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+#music-btn:hover {
+    transform: scale(1.1);
+    background-color: var(--white);
+}
+
+/* ===== עיצוב החיות ===== */
+.jungle {
+    display: flex;
+    flex-wrap: wrap;            /* כרטיסים יורדים שורה כשאין מקום */
+    justify-content: center;    /* ממרכז גם את השורה האחרונה */
+    gap: 25px;
+    padding: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ===== כרטיסי החיה ===== */
+.animal {
+    width: 220px;
+    background-color: var(--white);
+    color: var(--dark-green);
+    border-radius: 20px;
+    padding: 12px;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.animal:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+}
+
+.animal img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;          /* חותך את התמונות באותו הגודל */
+    border-radius: 14px;
+}
+
+.animal h3 {
+    margin: 10px 0 6px;
+    font-size: 1.4rem;
+}
+
+/*מקש בכרטיס*/
+.key {
+    display: inline-block;
+    background-color: var(--green);
+    color: var(--yellow);
+    font-weight: 600;
+    width: 36px;
+    height: 36px;
+    line-height: 36px;
+    border-radius: 50%;
+}
+
+/* ===== מצב ניגון ===== */
+.animal.playing {
+    transform: scale(1.1);
+    background-color: var(--yellow);
+    box-shadow: 0 0 30px var(--yellow);
+}
+
+/* ===== הודעה ותחתית ===== */
+#message {
+    font-size: 1.3rem;
+    margin: 10px 20px 30px;
+    color: var(--yellow);
+}
+
+footer {
+    padding: 20px;
+    font-size: 0.85rem;
+    color: var(--light-green);
+}
+
+/* ===== אנימציה כותרת ===== */
+@keyframes swing {
+    0%   { transform: rotate(-2deg); }
+    50%  { transform: rotate(2deg); }
+    100% { transform: rotate(-2deg); }
+}
+
+/* ===== רספונסיביות  ===== */
+
+/* טאבלט */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.2rem;
+    }
+    .animal {
+        width: 180px;
+    }
+    .animal img {
+        height: 140px;
+    }
+}
+
+/* טלפון */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+    .jungle {
+        gap: 15px;
+        padding: 15px;
+    }
+    .animal {
+        width: 45%;             /*  שתי חיות בשורה */
+    }
+    .animal img {
+        height: 110px;
+    }
+}
